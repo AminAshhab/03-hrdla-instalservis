@@ -22,24 +22,6 @@ function Booking() {
               Stačí pár vět o tom, co potřebujete. Domluvíme termín návštěvy a
               zdarma vám připravíme přesnou cenovou nabídku.
             </p>
-            <div className="booking-meta reveal">
-              <div className="booking-meta-row">
-                <span className="ico">☎</span>
-                <a href="tel:+420736629001">+420 736 629 001</a>
-              </div>
-              <div className="booking-meta-row">
-                <span className="ico">@</span>
-                <a href="mailto:info@hrdlainstalservis.cz">info@hrdlainstalservis.cz</a>
-              </div>
-              <div className="booking-meta-row">
-                <span className="ico">⌚</span>
-                <span>Po–Pá 7:00–17:00</span>
-              </div>
-              <div className="booking-meta-row">
-                <span className="ico">IG</span>
-                <span>instalatersky_servis_olomouc</span>
-              </div>
-            </div>
           </div>
 
           <form className="booking-form reveal" onSubmit={onSubmit}>

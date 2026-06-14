@@ -11,7 +11,6 @@ import Process from './components/Process.jsx'
 import Pricing from './components/Pricing.jsx'
 import Booking from './components/Booking.jsx'
 import Contact from './components/Contact.jsx'
-import Footer from './components/Footer.jsx'
 import StickyCall from './components/StickyCall.jsx'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -95,7 +94,6 @@ function App() {
       <Pricing />
       <Booking />
       <Contact />
-      <Footer />
       <StickyCall />
     </div>
   )
