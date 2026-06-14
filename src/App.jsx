@@ -72,8 +72,7 @@ function App() {
       const heroTimeline = gsap.timeline({ defaults: { ease: 'power3.out' } })
       heroTimeline
         .to('.hero .hero-eyebrow', { opacity: 1, y: 0, duration: 0.8, delay: 0.2 })
-        .to('.hero .hero-visual', { opacity: 1, y: 0, duration: 1.4, ease: 'power2.out' }, '-=0.7')
-        .to('.hero h1 .line-1', { opacity: 1, y: 0, duration: 1.0 }, '-=1.2')
+        .to('.hero h1 .line-1', { opacity: 1, y: 0, duration: 1.0 }, '-=0.5')
         .to('.hero h1 .line-2', { opacity: 1, y: 0, duration: 1.0 }, '-=0.7')
         .to('.hero .hero-sub', { opacity: 1, y: 0, duration: 0.9 }, '-=0.6')
         .to('.hero .hero-actions', { opacity: 1, y: 0, duration: 0.8 }, '-=0.5')
